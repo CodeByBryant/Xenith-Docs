@@ -86,7 +86,7 @@ top, then three groups:
 
 - **Daily:** Plan, Calendar, Focus and Reflection.
 - **Understand:** Insights, Life Dimensions, Growth Path and Coach.
-- **Workspace:** Projects and Worlds.
+- **Workspace:** Projects.
 
 Every page has its own icon, and Settings opens from your profile button at the bottom.
 Nothing is folded away: all of it is one click from where you are.
