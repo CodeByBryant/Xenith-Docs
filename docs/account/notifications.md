@@ -61,7 +61,7 @@ single button, works for 72 hours, and only marks that one intention done. See
 
 Most apps use notifications to pull you back in. Xenith uses them sparingly, to
 support a habit *you* chose, never to manufacture urgency. There are no
-streak-loss warnings and no guilt-trip badges. If a reminder ever feels like
+loss warnings and no guilt-trip messages. If a reminder ever feels like
 noise, turn it off; the app works perfectly without it.
 
 ## Turning them off

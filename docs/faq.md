@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: FAQ
-description: "Frequently asked questions about Xenith: pricing, privacy, platforms, AI, streaks, and how the app works."
+description: "Frequently asked questions about Xenith: pricing, privacy, platforms, AI, and how the app works."
 keywords:
   - xenith faq
   - is xenith free
@@ -61,17 +61,10 @@ started.
 
 ## What makes Xenith different from other productivity apps?
 
-Most apps optimize for *activity*: more tasks, longer streaks, more
+Most apps optimize for *activity*: more tasks, more time in the app, more
 notifications. Xenith optimizes for *intention*. It brings the eight
 [Life Dimensions](./life-dimensions/overview.md) that matter into one calm
-workspace and helps you make steady, considered progress. There's no streak to
-protect and no vanity metric to chase.
-
-## Does Xenith have streaks?
-
-No, by design. Xenith deliberately has **no streak counters** anywhere. You'll
-see your history and trends, but never a number daring you not to break it.
-Progress here is about direction, not perfect attendance.
+workspace and helps you make steady, considered progress. There's no vanity metric to chase.
 
 ## What platforms does Xenith run on?
 

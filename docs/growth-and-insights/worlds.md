@@ -24,7 +24,7 @@ middle and a panel for its look on the right.
 
 - A World never shrinks, fades or resets. If you delete old entries, your World
   keeps what it has.
-- There is no daily target, no streak and no "you haven't" message. Xenith never
+- There is no daily target and no "you haven't" message. Xenith never
   sends you a notification about your World, and it never mentions a gap.
 - Nothing is compared with other people. There are no shared scores.
 - Everything about it is free. Customizing is cosmetic, and there is nothing to

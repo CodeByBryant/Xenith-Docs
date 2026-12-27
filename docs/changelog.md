@@ -88,7 +88,7 @@ less of. Free for everyone.
   it happens, with an optional daily limit that is shown beside your count as a plain
   fact ("2 today, limit 3") and never as a pass or a fail.
 - **Any day.** Look at an earlier day and log it there. Each habit shows a plain total
-  for the last seven days. No streaks, no scores.
+  for the last seven days. 
 - **A dashboard card.** Add **Habits** from **Customize** to tick today's habits from
   the dashboard.
 
@@ -576,7 +576,7 @@ were added or removed.
 
 **Out of beta, and your data is truly yours.**
 
-- **Xenith is out of beta.** Same calm, no-streaks app you've been using, now on
+- **Xenith is out of beta.** Same calm app you've been using, now on
   its stable 2.x release line.
 - **Delete account now means delete.** Removing your account permanently and
   immediately erases all of your data (every entry, across every dimension),
@@ -616,7 +616,7 @@ were added or removed.
 **Gentle reminders, never nagging.**
 
 - **Push notifications.** Opt in to quiet nudges for intentions, routines, and
-  reflection. No streak-loss warnings, ever.
+  reflection. No guilt-trip messages.
 - **Install to home screen** on mobile for an app-like experience with
   notifications.
 - Reliability and error-monitoring improvements behind the scenes.
@@ -656,4 +656,3 @@ were added or removed.
 - A distraction-free [Projects](./growth-and-insights/projects.md) workspace.
 - Secure sign-in (email and password, Google, or Microsoft) and a calm,
   dark-by-default interface.
-- And, on principle: **no streaks**, anywhere.

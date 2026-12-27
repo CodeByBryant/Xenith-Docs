@@ -91,9 +91,9 @@ Come back in the evening and mark each intention as completed, partial, or
 deferred. This closes the feedback loop most tools skip. The goal isn't a perfect
 score. It's calibration. If three is consistently too many, do two well.
 
-> **No streaks here either**
+> **Read the trend**
 >
-> Xenith tracks your completion *trend* over time, never a streak. A steady 60–80%
+> Xenith shows your completion *trend* over time. A steady 60–80%
 > completion rate on meaningful intentions is healthier than a 100% rate on trivial
 > ones.
 
