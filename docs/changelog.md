@@ -272,7 +272,7 @@ were added or removed.
   mountains are, and animals on or off. Changes still preview live and save when you
   press Save.
 - Worlds you already have keep their look settings; they just get the new planet. See
-  [Worlds](./growth-and-insights/worlds.md).
+  Worlds (since removed).
 
 **Six new free tools, no account needed.**
 
@@ -308,7 +308,7 @@ were added or removed.
 - **Worlds.** A customizable planet that starts as bare rock and grows as you finish
   intentions, focus, do routines, reflect and write gratitude. It only goes up, never
   messages you, is free, and can be turned off in Settings. See
-  [Worlds](./growth-and-insights/worlds.md).
+  Worlds (since removed).
 - **A Focus session and a reflection in onboarding.** Onboarding is now nine steps:
   after your intention you can create your World, try a short Focus session on it,
   say how it went, and finish the intention from there. Every step after the
