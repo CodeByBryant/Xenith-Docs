@@ -108,10 +108,9 @@ day. Its yes or no questions (caffeine, screen time before bed, exercise, stress
 about the day before, and Insights places them on that day. Your data export keeps
 each answer on the date of the log.
 
-## No streaks, no guilt
+## No guilt
 
-Insights shows direction, not perfection. There are no streaks to protect and no red
-marks for an off day.
+Insights shows direction, not perfection. There are no red marks for an off day.
 
 ## Related
 

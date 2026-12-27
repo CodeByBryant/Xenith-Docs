@@ -103,10 +103,10 @@ The [Insights dashboard](../growth-and-insights/insights.md) plots all your
 dimensions together on a balance chart. One glance shows which areas are strong
 and which need attention, without reading a report.
 
-> **No streaks**
+> **Trends over time**
 >
-> Like everything in Xenith, dimensions show **trends and history**, never streaks.
-> The aim is broad balance over time, not a perfect record in any single area.
+> Like everything in Xenith, dimensions show **trends and history**. The aim is
+> broad balance over time, not a perfect record in any single area.
 
 ## The framework behind it
 

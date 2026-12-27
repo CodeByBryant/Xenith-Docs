@@ -40,11 +40,10 @@ Each day, open the routine and check off steps as you complete them. A progress
 bar fills as you go, giving you a clear sense of where you are without any
 pressure to be perfect.
 
-> **Consistency, not streaks**
+> **See your rhythm**
 >
 > Routines show your **completion history** as a calendar view so you can see your
-> rhythm over time. There's no streak counter to break. A missed day is just a
-> missed day, not a failure to start over.
+> rhythm over time. A missed day is just a missed day.
 
 ## Multiple routines per slot
 
