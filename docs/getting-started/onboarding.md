@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Onboarding
-description: "What happens the first time you open Xenith: pick a goal, set one intention, create your World, optionally connect your tools, and see the first-week Pro offer."
+description: "What happens the first time you open Xenith: pick a goal, set one intention, spend ten minutes on it, optionally connect your tools, and see the first-week Pro offer."
 keywords:
   - xenith onboarding
   - set up xenith
@@ -12,11 +12,10 @@ keywords:
 # Onboarding
 
 The first time you sign in, Xenith asks for just enough to give you a useful
-first day: a goal, one intention, and a first look at your World. It takes a
-couple of minutes. Everything after the intention is optional, and **Back** and
-**Forward** let you review or change anything before you finish. Focus and rating
-your life dimensions are not part of setup: you start a Focus session from your
-dashboard, and rate your dimensions on the **Life Dimensions** page when you want to.
+first day: a goal, one intention, and ten minutes on it. It takes a couple of
+minutes, or a little longer if you do the ten minutes. Everything after the intention is optional, and **Back** and
+**Forward** let you review or change anything before you finish. Rating your
+life dimensions is not part of setup: you rate your dimensions on the **Life Dimensions** page when you want to.
 
 ## The flow
 
@@ -39,23 +38,24 @@ dashboard, and rate your dimensions on the **Life Dimensions** page when you wan
    | Understand my patterns | Mind, Rest, Work |
 
 3. **Set one intention.** A single, specific thing you want to move forward
-   today. This is the heart of the deliberate-living loop. Under it you can
-   choose **Email me around** an hour. It is off until you pick one, and Xenith
-   then sends one email around that time. If that hour has already passed today,
-   the intention is planned for tomorrow instead. See
-   [Email reminders](../daily-workflow/daily-intentions.md#email-reminders).
-4. **Connect your tools (optional).** A grid of the tools Xenith can work with:
+   today. This is the heart of the deliberate-living loop. Under it, **When should
+   your daily email arrive?** has 8:00 AM chosen. Pick 12:00 PM or 6:00 PM
+   instead, or switch it off. See [Daily email](../account/notifications.md#daily-email).
+4. **Do it now (optional).** Ten minutes on what you just wrote. Finishing turns
+   over your first [card](../daily-workflow/day-count.md). You can also mark it
+   done, or press **Not now**.
+5. **Connect your tools (optional).** A grid of the tools Xenith can work with:
    Google Calendar, Google Docs, Notion, Microsoft To Do, Todoist and Apple
    Calendar. Open a card, switch on only what you want, and Xenith asks that app for
    just that. Google Docs and the Notion import switch connect an account for
    [importing](../projects-import/import-overview.md); nothing is imported during
    onboarding. Everything here is free, can be skipped, and never blocks finishing
    setup. See [Integrations](../integrations/calendar-sync.md).
-5. **Try Pro for $1 (only if you have never had Pro).** $1 today for 7 days of Pro,
+6. **Try Pro for $1 (only if you have never had Pro).** $1 today for 7 days of Pro,
    then $7.99 a month unless you cancel. We email you 2 days and 1 day before the
    first full charge, and you can cancel any time in Settings. **Not now** skips it
    and costs nothing. See [Pro and billing](../account/pro-and-billing.md).
-6. **Your Xenith system.** A one-screen summary: your goal, the dimensions it
+7. **Your Xenith system.** A one-screen summary: your goal, the dimensions it
    keeps in view, and what to do next. It also shows how to put Xenith on your home
    screen, for your device. Then straight into the app.
 
