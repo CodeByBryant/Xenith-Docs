@@ -71,9 +71,8 @@ hour you chose. Repeating intentions do not have reminders. Turn reminders off
 any time with the unsubscribe link in the email or in
 [Notifications](../account/notifications.md).
 
-The hour picker appears as soon as you open the add form, and also in
-[onboarding](../getting-started/onboarding.md), where it is optional and never
-pre-selected.
+The hour picker appears as soon as you open the add form. Separately, you can
+have a [daily email](../account/notifications.md#daily-email) with your one thing.
 
 **Mark done from the email.** Each intention in a reminder email has a **Mark
 done** link. It opens a page with one button, and nothing changes until you press

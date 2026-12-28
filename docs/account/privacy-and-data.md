@@ -93,7 +93,7 @@ There are two parts, and it helps to know the difference:
   onboarding step you reached, when you first wrote an intention, completed one,
   finished a Focus session (including the one you can start during onboarding) or
   saved a reflection, when you mark an intention done from the link in a reminder
-  email, when your World reaches a new stage, and which calendar days you were
+  or daily email, when you finish a day, and which calendar days you were
   active (counted in your timezone). These are names of actions, counts and dates.
   They never include what you wrote, your reflections, or any health, finance or
   other personal content.

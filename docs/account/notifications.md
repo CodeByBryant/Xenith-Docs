@@ -1,11 +1,12 @@
 ---
 sidebar_position: 2
 title: Notifications
-description: How Xenith's gentle push notifications work, how to enable them, and how to turn them off.
+description: "The daily email, email reminders and push notifications: what each one sends and how to turn it off."
 keywords:
   - push notifications
   - app reminders
   - enable notifications
+  - daily email
   - web push
 ---
 
@@ -43,6 +44,24 @@ Push reminders aren't available in the [desktop app](../getting-started/desktop-
 the toggle isn't offered there. The app still shows system notifications for your Focus timer
 and its own notices. To get reminders on a computer, use Xenith in your browser, or the
 [email reminders](#email-reminders) below.
+
+## Daily email
+
+One email a day, at the hour you choose, with your one thing for today. It has a
+**Mark done** link, a button that starts ten minutes of Focus on it, and your
+[day count](../daily-workflow/day-count.md). With nothing set for today, it asks
+for one line.
+
+- **Choosing it.** It is offered in [onboarding](../getting-started/onboarding.md)
+  and, if you joined before it existed, once on your dashboard. You can change the
+  time or turn it off in [Settings](./settings.md).
+- **It stops by itself** after seven days with nothing done, and starts again once
+  you do something.
+- **One email, not two.** On a day you have set an email reminder on an intention,
+  the reminder is that day's email. While the daily email is running, the getting
+  started tips and recaps are not sent.
+- **Unsubscribing** from the link at the bottom turns off the daily email and
+  intention reminders together. Choosing a time in Settings turns them back on.
 
 ## Email reminders
 

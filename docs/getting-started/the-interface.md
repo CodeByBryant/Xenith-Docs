@@ -25,7 +25,7 @@ minutes focused today"), then surfaces what's relevant right now:
   and what is dated in the next week in your databases, with **New page** (or one from a
   template) to start something. It reads page titles only, and a date that has passed
   is shown as a date, not as something overdue.
-- **Today:** your [intentions](../daily-workflow/daily-intentions.md) with
+- **Today:** your [day count](../daily-workflow/day-count.md), your [intentions](../daily-workflow/daily-intentions.md) with
   progress, the next thing to [Focus](../daily-workflow/focus.md) on, and anything
   still open from earlier days. With nothing planned yet, **Draft my day** lists what
   is already in Xenith, still-open intentions and today's calendar events, each with
@@ -38,10 +38,10 @@ minutes focused today"), then surfaces what's relevant right now:
   events. Counts only, no comparisons.
 - **Calendar**.
 - Your active [routines](../daily-workflow/routines.md) and your latest reflection.
-- A **Balance** wheel of your [Life Dimensions](../life-dimensions/overview.md), your
-  **World**, and **Your tools** (the free dimension tools, ordered by the dimensions you
+- A **Balance** wheel of your [Life Dimensions](../life-dimensions/overview.md) and
+  **Your tools** (the free dimension tools, ordered by the dimensions you
   chose, with Pro tools as a compact locked tile). A dashboard you haven't arranged yet
-  doesn't show these three: add them from **Customize**. If you have already arranged
+  doesn't show these two: add them from **Customize**. If you have already arranged
   your dashboard, nothing is taken away.
 - A search bar in the header (or <kbd>Ctrl</kbd> + <kbd>K</kbd>) and quick actions.
 
