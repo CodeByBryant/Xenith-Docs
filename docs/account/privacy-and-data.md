@@ -97,10 +97,11 @@ There are three parts, and it helps to know the difference:
   active (counted in your timezone). These are names of actions, counts and dates.
   They never include what you wrote, your reflections, or any health, finance or
   other personal content.
-- **Article button totals.** Daily totals of how often a sign-up button on a
-  public article was seen or pressed, and how often the sign-up page was opened
-  from one. A total records only the article, which button and the day, with no
-  cookie, identifier, IP address or account. The banner doesn't change them.
+- **Article button and tool totals.** Daily totals of how often a sign-up button
+  on a public article was seen or pressed, how often a free tool in one was seen,
+  opened, started or finished, and how often the sign-up page was opened from one.
+  A total records only the article, which button or step and the day, never what
+  you type in a tool, with no cookie, identifier, IP address or account. The banner doesn't change them.
   Signed-in readers and browsers that send Do Not Track or Global Privacy Control
   are not counted.
 
